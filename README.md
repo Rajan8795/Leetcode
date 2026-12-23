@@ -5,10 +5,12 @@
 |  |
 | ------- |
 | [0049-group-anagrams](https://github.com/Rajan8795/Leetcode/tree/master/0049-group-anagrams) |
+| [2570-merge-two-2d-arrays-by-summing-values](https://github.com/Rajan8795/Leetcode/tree/master/2570-merge-two-2d-arrays-by-summing-values) |
 ## Hash Table
 |  |
 | ------- |
 | [0049-group-anagrams](https://github.com/Rajan8795/Leetcode/tree/master/0049-group-anagrams) |
+| [2570-merge-two-2d-arrays-by-summing-values](https://github.com/Rajan8795/Leetcode/tree/master/2570-merge-two-2d-arrays-by-summing-values) |
 ## String
 |  |
 | ------- |
@@ -31,4 +33,8 @@
 |  |
 | ------- |
 | [0231-power-of-two](https://github.com/Rajan8795/Leetcode/tree/master/0231-power-of-two) |
+## Two Pointers
+|  |
+| ------- |
+| [2570-merge-two-2d-arrays-by-summing-values](https://github.com/Rajan8795/Leetcode/tree/master/2570-merge-two-2d-arrays-by-summing-values) |
 <!---LeetCode Topics End-->
