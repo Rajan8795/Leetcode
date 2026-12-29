@@ -27,6 +27,7 @@
 ## Recursion
 |  |
 | ------- |
+| [0021-merge-two-sorted-lists](https://github.com/Rajan8795/Leetcode/tree/master/0021-merge-two-sorted-lists) |
 | [0050-powx-n](https://github.com/Rajan8795/Leetcode/tree/master/0050-powx-n) |
 | [0231-power-of-two](https://github.com/Rajan8795/Leetcode/tree/master/0231-power-of-two) |
 ## Bit Manipulation
@@ -37,4 +38,8 @@
 |  |
 | ------- |
 | [2570-merge-two-2d-arrays-by-summing-values](https://github.com/Rajan8795/Leetcode/tree/master/2570-merge-two-2d-arrays-by-summing-values) |
+## Linked List
+|  |
+| ------- |
+| [0021-merge-two-sorted-lists](https://github.com/Rajan8795/Leetcode/tree/master/0021-merge-two-sorted-lists) |
 <!---LeetCode Topics End-->
