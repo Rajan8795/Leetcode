@@ -24,6 +24,7 @@
 | ------- |
 | [0050-powx-n](https://github.com/Rajan8795/Leetcode/tree/master/0050-powx-n) |
 | [0231-power-of-two](https://github.com/Rajan8795/Leetcode/tree/master/0231-power-of-two) |
+| [0507-perfect-number](https://github.com/Rajan8795/Leetcode/tree/master/0507-perfect-number) |
 ## Recursion
 |  |
 | ------- |
