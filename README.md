@@ -5,11 +5,13 @@
 |  |
 | ------- |
 | [0049-group-anagrams](https://github.com/Rajan8795/Leetcode/tree/master/0049-group-anagrams) |
+| [0229-majority-element-ii](https://github.com/Rajan8795/Leetcode/tree/master/0229-majority-element-ii) |
 | [2570-merge-two-2d-arrays-by-summing-values](https://github.com/Rajan8795/Leetcode/tree/master/2570-merge-two-2d-arrays-by-summing-values) |
 ## Hash Table
 |  |
 | ------- |
 | [0049-group-anagrams](https://github.com/Rajan8795/Leetcode/tree/master/0049-group-anagrams) |
+| [0229-majority-element-ii](https://github.com/Rajan8795/Leetcode/tree/master/0229-majority-element-ii) |
 | [2570-merge-two-2d-arrays-by-summing-values](https://github.com/Rajan8795/Leetcode/tree/master/2570-merge-two-2d-arrays-by-summing-values) |
 ## String
 |  |
@@ -19,6 +21,7 @@
 |  |
 | ------- |
 | [0049-group-anagrams](https://github.com/Rajan8795/Leetcode/tree/master/0049-group-anagrams) |
+| [0229-majority-element-ii](https://github.com/Rajan8795/Leetcode/tree/master/0229-majority-element-ii) |
 ## Math
 |  |
 | ------- |
@@ -43,4 +46,12 @@
 |  |
 | ------- |
 | [0021-merge-two-sorted-lists](https://github.com/Rajan8795/Leetcode/tree/master/0021-merge-two-sorted-lists) |
+## Counting
+|  |
+| ------- |
+| [0229-majority-element-ii](https://github.com/Rajan8795/Leetcode/tree/master/0229-majority-element-ii) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0229-majority-element-ii](https://github.com/Rajan8795/Leetcode/tree/master/0229-majority-element-ii) |
 <!---LeetCode Topics End-->
